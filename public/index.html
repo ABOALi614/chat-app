@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>غرفة دردشة الأصدقاء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="auth-screen">
+        <div class="card">
+            <h2>دخول الغرفة 🔒</h2>
+            <input type="password" id="pass-input" placeholder="اكتب كلمة السر هنا...">
+            <button onclick="join()">دخول</button>
+            <p id="error-msg"></p>
+        </div>
+    </div>
+
+    <div id="chat-screen" class="hidden">
+        <div class="chat-container">
+            <div id="messages"></div>
+            <div class="controls">
+                <input type="text" id="msg-input" placeholder="اكتب رسالة...">
+                <button id="send-btn">إرسال</button>
+                <button id="record-btn">🎤</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="signature">
+        Developed with ❤️ By <a href="https://ahmedabdalgayed.github.io/"><span>Ahmed Abd-Algayed</span></a>
+    </footer>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

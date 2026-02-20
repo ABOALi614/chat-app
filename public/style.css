@@ -1,0 +1,103 @@
+body {
+    background: #121212;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.chat-container {
+    width: 90vw;
+    max-width: 500px;
+    height: 80vh;
+    background: #1e1e1e;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.msg {
+    background: #007bff;
+    padding: 8px 15px;
+    border-radius: 15px;
+    width: fit-content;
+    max-width: 80%;
+}
+
+.controls {
+    display: flex;
+    padding: 10px;
+    background: #252525;
+    gap: 5px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#record-btn {
+    background: #dc3545;
+}
+
+.signature {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #888;
+    /* لون رمادي هادي */
+    letter-spacing: 1px;
+    font-family: 'Courier New', Courier, monospace;
+    /* خط يوحي بالبرمجة */
+}
+
+.signature span {
+    color: #28a745;
+    /* لون أخضر عشان اسمك ينور */
+    font-weight: bold;
+    text-transform: uppercase;
+}
